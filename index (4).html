@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RemoteJobsHub – Data entry and data analyst jobs worldwide</title>
+<meta name="description" content="Find remote and on-site data entry, data analyst and IT jobs in Germany, Australia, the UK, Canada, the USA and Pakistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213d;--muted:#55627a;--bg:#f2f6f9;--card:#fff;--line:#d9e1ea;--brand:#0b6e6e;--brand-d:#085454;--sun:#f4b400}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--ink);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.25rem;color:#fff;text-decoration:none}
+.logo span{color:var(--sun)}
+nav a{color:#dbe4f0;text-decoration:none;margin-left:18px;font-weight:600;font-size:.95rem}
+nav a:hover{color:#fff}
+.hero{background:var(--ink);color:#fff;padding:36px 0 56px}
+.hero h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 10px;max-width:16ch}
+.hero p{margin:0 0 24px;color:#c5d2e4;max-width:52ch}
+.search{display:grid;grid-template-columns:2fr 1fr auto;gap:10px;background:#fff;padding:10px;border-radius:12px}
+.search input,.search select{font:inherit;padding:12px;border:1px solid var(--line);border-radius:8px;min-width:0;color:var(--ink);background:#fff}
+.btn{display:inline-block;font:inherit;font-weight:800;border:0;border-radius:8px;padding:12px 20px;background:var(--sun);color:var(--ink);cursor:pointer;text-decoration:none;text-align:center}
+.btn:hover{filter:brightness(.95)}
+.btn.dark{background:var(--brand);color:#fff}
+.btn.dark:hover{background:var(--brand-d)}
+.chips{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.chip{font:inherit;font-weight:600;font-size:.9rem;padding:7px 14px;border-radius:99px;border:1px solid #3b4d73;background:transparent;color:#dbe4f0;cursor:pointer}
+.chip[aria-pressed="true"]{background:#fff;color:var(--ink);border-color:#fff}
+main section{padding:44px 0}
+h2{font-size:1.6rem;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 22px}
+#count{font-weight:700;margin:-18px 0 14px;color:var(--muted)}
+.job{display:grid;grid-template-columns:1fr auto;gap:10px 18px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:12px;align-items:center}
+.job.feat{border-left:5px solid var(--sun)}
+.job h3{margin:0;font-size:1.08rem}
+.job .meta{color:var(--muted);font-size:.92rem}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px;background:#e1f0f0;color:var(--brand-d);margin-right:6px}
+.tag.on{background:#eee9fb;color:#4a3a8c}
+.tag.f{background:#fff3cc;color:#6b4e00}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:10px;padding:28px;text-align:center;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.plan{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px}
+.plan.hl{border:2px solid var(--brand)}
+.price{font-size:2rem;font-weight:800;margin:6px 0}
+.plan ul{padding-left:18px;margin:10px 0 18px;color:var(--muted)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.note{font-size:.9rem;color:var(--muted);margin-top:14px}
+.legal h3{margin:22px 0 4px;font-size:1.05rem}.legal p,.legal li{color:var(--muted);max-width:75ch}.legal ul{padding-left:20px}.updated{font-size:.9rem;color:var(--muted)}
+footer{background:var(--ink);color:#c5d2e4;padding:28px 0;font-size:.92rem}
+footer a{color:#fff}
+@media(max-width:640px){.search{grid-template-columns:1fr}.job{grid-template-columns:1fr}nav a{margin-left:0;margin-right:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Remote<span>Jobs</span>Hub</a>
+    <nav aria-label="Main">
+      <a href="#jobs">Jobs</a>
+      <a href="#post">Post a job</a>
+      <a href="#cv">CV help</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <h1>Find data entry and data analyst jobs worldwide</h1>
+    <p>Remote and on-site roles in Germany, Australia, the UK, Canada, the USA and Pakistan. Search, then apply in one click.</p>
+    <form class="search" id="searchForm" role="search">
+      <input id="q" type="search" placeholder="Job title or keyword, e.g. data entry" aria-label="Job title or keyword">
+      <select id="country" aria-label="Country"></select>
+      <button class="btn" type="submit">Search jobs</button>
+    </form>
+    <div class="chips" role="group" aria-label="Job type">
+      <button class="chip" data-type="All" aria-pressed="true">All</button>
+      <button class="chip" data-type="Remote" aria-pressed="false">Remote</button>
+      <button class="chip" data-type="On-site" aria-pressed="false">On-site</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section id="jobs">
+    <div class="wrap">
+      <h2>Latest jobs</h2>
+      <p class="sub">Featured jobs appear first.</p>
+      <p id="count" aria-live="polite"></p>
+      <div id="list"></div>
+      <p class="note">These are sample listings. Replace them with real jobs by editing the <code>JOBS</code> list in this file's script.</p>
+    </div>
+  </section>
+
+  <section id="post" class="alt">
+    <div class="wrap">
+      <h2>Post a job</h2>
+      <p class="sub">Reach people looking for data entry, analyst and IT work. Pay once per listing.</p>
+      <div class="grid">
+        <div class="plan">
+          <h3>Basic listing</h3>
+          <div class="price">$10</div>
+          <ul><li>Live for 30 days</li><li>Appears in search</li><li>Apply by email or link</li></ul>
+          <a class="btn dark" data-mail="Basic job listing">Post a basic job</a>
+        </div>
+        <div class="plan hl">
+          <h3>Featured listing</h3>
+          <div class="price">$30</div>
+          <ul><li>Live for 30 days</li><li>Pinned to the top with a highlight</li><li>Shared on our social pages</li></ul>
+          <a class="btn" data-mail="Featured job listing">Post a featured job</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cv">
+    <div class="wrap">
+      <h2>CV help for job seekers</h2>
+      <p class="sub">A clear CV gets more replies. Send your CV and the job you want.</p>
+      <div class="grid">
+        <div class="plan">
+          <h3>CV review</h3>
+          <div class="price">$5</div>
+          <ul><li>Written feedback in 48 hours</li><li>Fixes for layout and wording</li></ul>
+          <a class="btn dark" data-mail="CV review">Get a review</a>
+        </div>
+        <div class="plan">
+          <h3>CV writing</h3>
+          <div class="price">$15</div>
+          <ul><li>New CV written for you</li><li>Matched to your target job</li></ul>
+          <a class="btn dark" data-mail="CV writing">Order a CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="sub">Questions, partnerships or a job you want listed? Email us at <a id="mailLink" href="#"></a>.</p>
+    </div>
+  </section>
+  <section id="about">
+    <div class="wrap legal">
+      <h2>About RemoteJobsHub</h2>
+      <p>RemoteJobsHub helps people find data entry, data analyst, IT and freelance jobs, remote or on-site, in Germany, Australia, the UK, Canada, the USA, Pakistan and worldwide. Employers can post jobs, and job seekers can get help with their CV.</p>
+      <p>We list jobs to help you search. We are not the employer, and we do not guarantee that you will get a job or that a listing is still open.</p>
+    </div>
+  </section>
+
+  <section id="privacy" class="alt">
+    <div class="wrap legal">
+      <h2>Privacy Policy</h2>
+      <p class="updated">Last updated: December 4, 2026</p>
+      <p>This policy explains what information RemoteJobsHub collects and how we use it. By using this website you agree to it.</p>
+
+      <h3>Information we collect</h3>
+      <ul>
+        <li><strong>Information you send us.</strong> If you email us to post a job or order CV help, we receive your name, email address, and anything you include, such as your CV, job details or phone number.</li>
+        <li><strong>Technical data.</strong> Our website is hosted on GitHub Pages, and fonts are loaded from Google Fonts. These services may receive your IP address, browser type and the pages you visit, as part of normal web hosting.</li>
+      </ul>
+      <p>We do not have user accounts, and we do not ask you to type personal details into this website. Search words you enter stay in your browser.</p>
+
+      <h3>How we use information</h3>
+      <ul>
+        <li>To reply to your messages and provide the service you asked for, such as a CV review.</li>
+        <li>To publish a job listing you asked us to post.</li>
+        <li>To keep the website working and safe.</li>
+      </ul>
+
+      <h3>Sharing</h3>
+      <p>We do not sell your personal information. We only share your CV or details with someone else if you ask us to. Job listings you ask us to post are public. Apply links on job listings take you to the employer, who has its own privacy practices.</p>
+
+      <h3>Cookies</h3>
+      <p>We do not set cookies or run advertising or tracking tools. If we add analytics or ads later, we will update this policy first.</p>
+
+      <h3>Third-party services</h3>
+      <p>GitHub (hosting) and Google Fonts (typefaces) process some technical data under their own privacy policies.</p>
+
+      <h3>How long we keep information</h3>
+      <p>We keep emails and files you send us only as long as needed to do the work you asked for, then delete them on request or when they are no longer needed.</p>
+
+      <h3>Your choices</h3>
+      <p>You can ask us to see, correct or delete the personal information we hold about you by emailing <a data-self href="#"></a>.</p>
+
+      <h3>Children</h3>
+      <p>This website is not meant for children under 16, and we do not knowingly collect their information.</p>
+
+      <h3>Changes to this policy</h3>
+      <p>We may update this policy. The date at the top shows when it last changed.</p>
+
+      <h3>Contact</h3>
+      <p>Questions about privacy? Email <a data-self href="#"></a>.</p>
+    </div>
+  </section>
+
+  <section id="terms">
+    <div class="wrap legal">
+      <h2>Terms of Use</h2>
+      <p class="updated">Last updated: December 4, 2026</p>
+      <ul>
+        <li><strong>Information only.</strong> Job listings are provided for information. We do not guarantee that any job is real, still open, or suitable for you. Check every employer before applying.</li>
+        <li><strong>Stay safe.</strong> Never pay money to get a job, and do not share bank details, passwords or ID documents with an employer you have not verified.</li>
+        <li><strong>Employers.</strong> You must post only real jobs that you have the right to advertise. We may remove any listing that is false, misleading or unlawful.</li>
+        <li><strong>Paid services.</strong> Prices for listings and CV help are shown on this website and may change. We agree the details with you by email before you pay.</li>
+        <li><strong>No guarantee of results.</strong> A CV review or CV writing service improves your CV but cannot promise an interview or a job.</li>
+        <li><strong>Liability.</strong> RemoteJobsHub is provided as is. To the extent allowed by law, we are not responsible for losses that come from using the website or from dealings with employers.</li>
+        <li><strong>Changes.</strong> We may update these terms. Continuing to use the website means you accept the updated terms.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><p><a href="#about">About</a> &nbsp; <a href="#privacy">Privacy Policy</a> &nbsp; <a href="#terms">Terms of Use</a> &nbsp; <a href="#contact">Contact</a></p>&copy; <span id="yr"></span> RemoteJobsHub. Always check a company before you share personal documents or pay anyone to get a job.</div>
+</footer>
+
+<script>
+// ===== Edit these =====
+var CONTACT_EMAIL = "logician1122@gmail.com";
+
+// Add real jobs here. featured:true pins a job to the top.
+var JOBS = [
+  {title:"Data Entry Operator",company:"Northwind Services",country:"Pakistan",type:"Remote",salary:"$300 – $450 / month",posted:"Today",featured:true,apply:"mailto:jobs@example.com"},
+  {title:"Junior Data Analyst",company:"Brightline Analytics",country:"United Kingdom",type:"Remote",salary:"£28,000 – £34,000 / year",posted:"Today",featured:true,apply:"mailto:jobs@example.com"},
+  {title:"Data Entry Clerk",company:"Maple Logistics",country:"Canada",type:"On-site",salary:"CA$20 – 24 / hour",posted:"1 day ago",apply:"mailto:jobs@example.com"},
+  {title:"Business Data Analyst",company:"Spree Retail GmbH",country:"Germany",type:"On-site",salary:"€42,000 – €50,000 / year",posted:"1 day ago",apply:"mailto:jobs@example.com"},
+  {title:"Remote Data Entry Specialist",company:"CloudDesk Inc.",country:"United States",type:"Remote",salary:"$12 – $16 / hour",posted:"2 days ago",apply:"mailto:jobs@example.com"},
+  {title:"IT Support Associate",company:"Harbour Tech",country:"Australia",type:"On-site",salary:"AU$60,000 – 70,000 / year",posted:"2 days ago",apply:"mailto:jobs@example.com"},
+  {title:"Data Analyst (Power BI)",company:"Karachi Digital",country:"Pakistan",type:"On-site",salary:"PKR 120,000 – 180,000 / month",posted:"3 days ago",apply:"mailto:jobs@example.com"},
+  {title:"Spreadsheet and Data Cleaning Freelancer",company:"Tidy Data Co.",country:"Worldwide",type:"Remote",salary:"$8 – $15 / hour",posted:"3 days ago",apply:"mailto:jobs@example.com"},
+  {title:"Customer Support Agent (Remote)",company:"Helpline Global",country:"Worldwide",type:"Remote",salary:"$400 – $600 / month",posted:"4 days ago",apply:"mailto:jobs@example.com"},
+  {title:"Video and Thumbnail Editor",company:"Creator Studio",country:"Worldwide",type:"Remote",salary:"$150 – $400 / month",posted:"5 days ago",apply:"mailto:jobs@example.com"},
+  {title:"Junior Web Developer",company:"Pixel Forge",country:"United Kingdom",type:"Remote",salary:"£30,000 – £38,000 / year",posted:"6 days ago",apply:"mailto:jobs@example.com"},
+  {title:"Data Operations Assistant",company:"Outback Freight",country:"Australia",type:"Remote",salary:"AU$55,000 – 65,000 / year",posted:"1 week ago",apply:"mailto:jobs@example.com"}
+];
+// ======================
+
+var state = {q:"", country:"All countries", type:"All"};
+var $ = function(id){return document.getElementById(id)};
+
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+
+function setupCountries(){
+  var set = {}; JOBS.forEach(function(j){set[j.country]=1});
+  var opts = ["All countries"].concat(Object.keys(set).sort());
+  $("country").innerHTML = opts.map(function(c){return "<option>"+esc(c)+"</option>"}).join("");
+}
+
+function render(){
+  var q = state.q.trim().toLowerCase();
+  var list = JOBS.filter(function(j){
+    var hay = (j.title+" "+j.company+" "+j.country).toLowerCase();
+    return (!q || hay.indexOf(q) > -1)
+      && (state.country === "All countries" || j.country === state.country)
+      && (state.type === "All" || j.type === state.type);
+  }).sort(function(a,b){return (b.featured?1:0)-(a.featured?1:0)});
+
+  $("count").textContent = list.length + (list.length === 1 ? " job found" : " jobs found");
+  if(!list.length){
+    $("list").innerHTML = '<div class="empty">No jobs match your search. Try a shorter keyword or choose All countries.</div>';
+    return;
+  }
+  $("list").innerHTML = list.map(function(j){
+    return '<article class="job'+(j.featured?' feat':'')+'">'+
+      '<div><h3>'+esc(j.title)+'</h3>'+
+      '<div class="meta">'+esc(j.company)+' &middot; '+esc(j.country)+' &middot; '+esc(j.salary)+' &middot; '+esc(j.posted)+'</div>'+
+      '<div style="margin-top:6px">'+(j.featured?'<span class="tag f">Featured</span>':'')+
+      '<span class="tag'+(j.type==="On-site"?' on':'')+'">'+esc(j.type)+'</span></div></div>'+
+      '<a class="btn dark" href="'+esc(j.apply)+'" target="_blank" rel="noopener">Apply</a></article>';
+  }).join("");
+}
+
+$("searchForm").addEventListener("submit",function(e){e.preventDefault();state.q=$("q").value;render();$("jobs").scrollIntoView()});
+$("q").addEventListener("input",function(){state.q=this.value;render()});
+$("country").addEventListener("change",function(){state.country=this.value;render()});
+document.querySelectorAll(".chip").forEach(function(b){
+  b.addEventListener("click",function(){
+    state.type=b.getAttribute("data-type");
+    document.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed",c===b?"true":"false")});
+    render();
+  });
+});
+
+document.querySelectorAll("[data-mail]").forEach(function(a){
+  a.href = "mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent(a.getAttribute("data-mail"));
+});
+document.querySelectorAll("[data-self]").forEach(function(a){a.href="mailto:"+CONTACT_EMAIL;a.textContent=CONTACT_EMAIL});
+$("mailLink").href = "mailto:"+CONTACT_EMAIL;
+$("mailLink").textContent = CONTACT_EMAIL;
+$("yr").textContent = new Date().getFullYear();
+
+setupCountries();
+render();
+</script>
+</body>
+</html>
